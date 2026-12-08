@@ -16,6 +16,16 @@ The generator writes the archive at `/` and `/archive/`, and articles at
 `/blog/<slug>/`. The shared page template and styles live in
 `ui/web/templates/home.html.tmpl`.
 
+## GitHub Pages deployment
+
+The workflow in `.github/workflows/deploy.yml`, **Build and deploy Atrium**,
+generates the site and publishes `dist/` to GitHub Pages. It runs automatically
+on pushes to `main`, or manually from **Actions → Build and deploy Atrium → Run
+workflow** once the workflow file is pushed to `main`.
+
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+Only source files need to be committed; the workflow generates the site output.
+
 ## Typography and layout
 
 The Writings archive and article pages share an 800px content column, aligned

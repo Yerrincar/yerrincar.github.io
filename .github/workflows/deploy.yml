@@ -1,4 +1,4 @@
-name: Deploy Atrium
+name: Build and deploy Atrium
 
 on:
   push:
