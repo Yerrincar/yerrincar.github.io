@@ -2,4 +2,7 @@ module Atrium
 
 go 1.25.0
 
-require github.com/a-h/templ v0.3.1001 // indirect
+require (
+	github.com/yuin/goldmark v1.7.16
+	gopkg.in/yaml.v3 v3.0.1
+)
